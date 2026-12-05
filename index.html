@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="mn">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Монгол орны ховордсон амьтдын хөрвүүлэгч</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div class="container">
+    <div class="header-section">
+        <h2>Монгол орны ховордсон амьтдын тайлбар толь бичиг</h2>
+        <button id="themeToggleBtn">🎨 Өнгө солих (Dark ⇄ Pig Pink)</button>
+    </div>
+    
+    <div class="converter-box">
+        <div class="input-group">
+            <label for="cyrillicInput">Кирилл бичгээр хайх/бичих:</label>
+            <input type="text" id="cyrillicInput" placeholder="Жишээ: Мазаалай баавгай, Тул...">
+        </div>
+        <div class="input-group">
+            <label for="mongolianOutput">Монгол бичгээр:</label>
+            <textarea id="mongolianOutput" readonly placeholder="Хөрвүүлсэн үр дүн энд гарна..."></textarea>
+        </div>
+    </div>
+
+    <h3>Бүх амьтдын өгөгдлийн сан (<span id="totalCount">0</span> амьтан)</h3>
+    <div class="table-container">
+        <table>
+            <thead>
+                <tr>
+                    <th>№</th>
+                    <th>Кирилл бичгээр</th>
+                    <th>Латин нэршил</th>
+                    <th>Үндэсний бичгээр</th>
+                </tr>
+            </thead>
+            <tbody id="animalTableBody">
+                <!-- JavaScript-ээр автоматаар бөглөгдөнө -->
+            </tbody>
+        </table>
+    </div>
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
