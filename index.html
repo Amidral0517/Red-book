@@ -3,46 +3,91 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Монгол орны ховордсон амьтдын хөрвүүлэгч</title>
+    <title>Монгол орны ховордсон амьтад</title>
     <link rel="stylesheet" href="style.css">
+    <script src="script.js" defer></script>
 </head>
 <body>
+    <main class="container">
 
-<div class="container">
-    <div class="header-section">
-        <h2>Монгол орны ховордсон амьтдын тайлбар толь бичиг</h2>
-        <button id="themeToggleBtn">🎨 Өнгө солих (Dark ⇄ Pig Pink)</button>
-    </div>
-    
-    <div class="converter-box">
-        <div class="input-group">
-            <label for="cyrillicInput">Кирилл бичгээр хайх/бичих:</label>
-            <input type="text" id="cyrillicInput" placeholder="Жишээ: Мазаалай баавгай, Тул...">
-        </div>
-        <div class="input-group">
-            <label for="mongolianOutput">Монгол бичгээр:</label>
-            <textarea id="mongolianOutput" readonly placeholder="Хөрвүүлсэн үр дүн энд гарна..."></textarea>
-        </div>
-    </div>
+        <header class="hero">
+            <p class="eyebrow">МОНГОЛ ӨВ · БАЙГАЛЬ ХАМГААЛАЛ</p>
+            <h1>Монгол орны ховордсон амьтад</h1>
+            <p class="hero-description">
+                Ховор амьтдын нэрийг кирилл болон үндэсний бичгээр танин мэдэх цахим толь
+            </p>
+            <div class="total-counter">
+                <strong id="totalCount">115</strong>
+                <span>амьтан бүртгэлтэй</span>
+            </div>
+        </header>
 
-    <h3>Бүх амьтдын өгөгдлийн сан (<span id="totalCount">0</span> амьтан)</h3>
-    <div class="table-container">
-        <table>
-            <thead>
-                <tr>
-                    <th>№</th>
-                    <th>Кирилл бичгээр</th>
-                    <th>Латин нэршил</th>
-                    <th>Үндэсний бичгээр</th>
-                </tr>
-            </thead>
-            <tbody id="animalTableBody">
-                <!-- JavaScript-ээр автоматаар бөглөгдөнө -->
-            </tbody>
-        </table>
-    </div>
-</div>
+        <section class="search-box">
+            <div class="search-input-group">
+                <label for="searchInput">Кирилл бичгээр хайх:</label>
+                <input
+                    type="text"
+                    id="searchInput"
+                    placeholder="Жишээ: Мазаалай, Тул..."
+                >
+            </div>
 
-<script src="script.js"></script>
+            <div class="result-input-group">
+                <label for="resultOutput">Монгол бичгээр үр дүн:</label>
+                <div class="result-wrapper">
+                    <input
+                        type="text"
+                        id="resultOutput"
+                        placeholder="Үр дүн энд гарна..."
+                        readonly
+                    >
+                    <button class="copy-btn" id="copyResult">Хуулах</button>
+                </div>
+            </div>
+        </section>
+
+        <nav class="filter-tabs">
+            <button class="tab-btn active" data-category="all">Бүгд (115)</button>
+            <button class="tab-btn" data-category="mammal">Хөхтөн (1–31)</button>
+            <button class="tab-btn" data-category="bird">Шувууд (32–102)</button>
+            <button class="tab-btn" data-category="reptile">Могой, мэлхий (103–108)</button>
+            <button class="tab-btn" data-category="fish">Загас (109–115)</button>
+        </nav>
+
+        <section class="list-heading">
+            <div>
+                <p class="eyebrow">СУДАЛЖ, ТАНИН МЭДЭХ</p>
+                <h2 class="section-title">Амьтдын сан</h2>
+            </div>
+            <span class="showing-count" id="showingCount"></span>
+        </section>
+
+        <section class="animal-list" id="animalList"></section>
+
+    </main>
+
+    <!-- Амьтны дэлгэрэнгүй цонх -->
+    <div class="modal" id="animalModal" aria-hidden="true">
+        <div class="modal-backdrop" data-close-modal></div>
+
+        <section class="modal-panel" role="dialog" aria-modal="true">
+            <button class="modal-close" data-close-modal>×</button>
+
+            <p class="eyebrow" id="modalCategory"></p>
+            <span class="modal-number" id="modalNumber"></span>
+
+            <h2 id="modalName"></h2>
+            <p class="modal-latin" id="modalLatin"></p>
+
+            <div class="modal-divider"></div>
+
+            <p class="modal-label">Үндэсний бичгээр</p>
+            <div class="modal-mongolian" id="modalMongolian"></div>
+
+            <button class="modal-copy" id="modalCopy">
+                Үндэсний бичгийг хуулах
+            </button>
+        </section>
+    </div>
 </body>
 </html>
