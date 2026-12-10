@@ -281,7 +281,7 @@ body {
     font-family: 'Noto Serif', serif;
     font-size: 16px;
     line-height: 1.5;
-    writing-mode: vertical-rl;
+    writing-mode: vertical-lr;
 }
 
 .empty-state {
@@ -388,7 +388,7 @@ body {
     font-family: 'Noto Serif', serif;
     font-size: 25px;
     line-height: 1.8;
-    writing-mode: vertical-rl;
+    writing-mode: vertical-lr;
 }
 
 .modal-copy {
