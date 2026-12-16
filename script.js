@@ -193,7 +193,7 @@ const animals = [
   {id:14,category:"mammal",name:"Бор гөрөөс",latin:"Capreolus pygargus",mongolian:"ᠪᠣᠷᠣ ᢉᠦᠷᠣᢉᠡᠰᠦ"},
   {id:15,category:"mammal",name:"Зэрлэг гахай",latin:"Sus scrofa",mongolian:"ᠵᠡᠷᠯᠢᠭ ᠭᠠᠬᠠᠢ"},
   {id:16,category:"mammal",name:"Шивэр халиу",latin:"Lutra lutra",mongolian:"ᠰᠢᠪᠤᠷ ᠬᠠᠯᠢᠭᠤ"},
-  {id:17,category:"mammal",name:"Булга",latin:"Martes zibellina",mongolian:"ᠪᠤᠯᠠᠭ᠎ᠠ"},
+  {id:17,category:"mammal",name:"Булга",latin:"Martes zibellina",mongolian:"ᠪᠤᠯᠤᠭ᠎ᠠ"},
   {id:18,category:"mammal",name:"Нохой зээх",latin:"Gulo gulo",mongolian:"ᠨᠣᠬᠠᠢ ᠵᠢᠭᠡᠭᠡ"},
   {id:19,category:"mammal",name:"Хярс",latin:"Vulpes corsac",mongolian:"ᠬᠢᠷᠰᠡ"},
   {id:20,category:"mammal",name:"Мануул мий",latin:"Otocolobus manul",mongolian:"ᠮᠠᠨᠠᠭᠣᠯ ᠮᠢᠢ"},
